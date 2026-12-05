@@ -23429,7 +23429,7 @@
 "moz-reorderable-list": 2,
 "moz-segmented-control": 6,
 "moz-select": 19,
-"moz-support-link": 80,
+"moz-support-link": 81,
 "moz-textarea": 3,
 "moz-toggle": 46,
 "moz-visual-picker": 4,
@@ -23437,6 +23437,6 @@
 "panel-list": 63
 },
 "date": "2026-12-04",
-"revision": "7a7c9bbedb"
+"revision": "e3e659aa94"
 }
 ]
