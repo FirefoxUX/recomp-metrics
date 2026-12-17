@@ -23807,7 +23807,7 @@
 "moz-box-item": 21,
 "moz-box-link": 2,
 "moz-breadcrumb-group": 1,
-"moz-button": 505,
+"moz-button": 506,
 "moz-button-group": 83,
 "moz-card": 45,
 "moz-checkbox": 18,
@@ -23837,6 +23837,6 @@
 "panel-list": 60
 },
 "date": "2026-12-16",
-"revision": "4be2d223d1"
+"revision": "d1465cfe71"
 }
 ]
