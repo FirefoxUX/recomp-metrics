@@ -23857,7 +23857,7 @@
 "moz-input-folder": 1,
 "moz-input-password": 6,
 "moz-input-search": 26,
-"moz-input-text": 19,
+"moz-input-text": 18,
 "moz-input-url": 3,
 "moz-label": 8,
 "moz-message-bar": 59,
@@ -23877,6 +23877,6 @@
 "panel-list": 60
 },
 "date": "2026-12-18",
-"revision": "887ab0a342"
+"revision": "2161b67e58"
 }
 ]
