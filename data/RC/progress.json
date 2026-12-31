@@ -24250,7 +24250,7 @@
 "moz-button": 510,
 "moz-button-group": 84,
 "moz-card": 44,
-"moz-checkbox": 18,
+"moz-checkbox": 19,
 "moz-fieldset": 11,
 "moz-five-star": 3,
 "moz-input-color": 4,
@@ -24277,6 +24277,6 @@
 "panel-list": 60
 },
 "date": "2026-12-30",
-"revision": "a4659fd047"
+"revision": "e98bc733c1"
 }
 ]
